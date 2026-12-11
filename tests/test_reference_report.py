@@ -36,4 +36,8 @@ def test_readme_headlines_match_frozen_reference_rows():
         "| Separate full-grid **CPU** verifier on H200 host | 85.35 s | **84.32 s** |",
     ):
         assert exact_row in readme
-    assert evidence["discussion_url"] in readme
+    discussion_url = evidence["discussion_url"].replace(
+        "https://github.com/AbdelStark/hallmark/",
+        "https://github.com/ai-verification-observatory/hallmark/",
+    )
+    assert discussion_url in readme

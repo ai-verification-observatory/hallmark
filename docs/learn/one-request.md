@@ -76,4 +76,5 @@ block verdict because it matches the CNN computation.
 [Run the full classifier guide](../DEMO.md) ·
 [Prove the pretrained response](../LLM-PROOF.md) ·
 [Audit the research evidence](../research/index.md) ·
-[Contribute a matched backend comparison](https://github.com/AbdelStark/hallmark/issues/112)
+[Contribute a matched backend comparison](https://github.com/ai-verification-observatory/hallmark/issues/112) ·
+[Explore the zkProbe roadmap](../ZKPROBE.md)

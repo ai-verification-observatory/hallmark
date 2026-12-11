@@ -67,9 +67,9 @@ floating-point model, hardware provenance and witness hiding are not claimed.
 | L1 GPU proving-session timer | **53.94 s**, versus 547.75 s SIMD | [Session boundary and raw segment logs](docs/REFERENCE-RUN.md#l1-complete-tinyllama-response) |
 | L1 complete segment commands | **155.89 s**, versus 679.49 s SIMD | Includes loading, trace generation, proving, inline verification and serialization |
 | L1 full-bundle verification | **84.32 s** CPU grid on the H200 host; **3.40–3.53 s** compiled-root Mac checks | [Different preprocessing, same proof payload](docs/PERFORMANCE.md#verifying-the-llm-bundle) |
-| L1 actual LLM proof JSON | **737,858,641 bytes** across 23 proofs | [Download proofs, statements and claims](https://github.com/AbdelStark/hallmark/releases/download/circle-reference-2026-10-28/llm-proofs.tar.gz) |
+| L1 actual LLM proof JSON | **737,858,641 bytes** across 23 proofs | [Download proofs, statements and claims](https://github.com/ai-verification-observatory/hallmark/releases/download/circle-reference-2026-10-28/llm-proofs.tar.gz) |
 | C1 nine classifier proofs | **24.061 s** final STWO calls; **50.028 s** complete prover processes | [Every stage and per-proof record on M4 Max](docs/REFERENCE-RUN.md#c1-default-classifier-workflow) |
-| C1 classifier verification and size | **0.807 s** in nine fresh verifier processes; **18,063,779 proof bytes** | [Actual proofs, caller inputs and logs](https://github.com/AbdelStark/hallmark/releases/download/circle-reference-2026-10-28/reference-records.tar.gz) |
+| C1 classifier verification and size | **0.807 s** in nine fresh verifier processes; **18,063,779 proof bytes** | [Actual proofs, caller inputs and logs](https://github.com/ai-verification-observatory/hallmark/releases/download/circle-reference-2026-10-28/reference-records.tar.gz) |
 | C1 complete controller | **302.96 s**, including fresh training, builds, proofs and checks | Excludes uv bootstrap; one instrumented observation |
 
 L1 and C1 are separate component runs on different machines, not one measured
@@ -90,3 +90,10 @@ STARK** circuits prove decisions from their integer exports.
 [Download a pinned model](docs/MODELS.md), read its model card, or
 [train and prove it yourself](docs/DEMO.md). These are research classifiers,
 not operational safety filters.
+
+## Next research tracks {#zkprobe-and-ai-rd-controls}
+
+Two open epics coordinate work beyond the completed integrity MVP:
+
+- [FlashProve track (#184)](https://github.com/ai-verification-observatory/hallmark/issues/184): move LLM proofs and a real decision classifier (`GLiNER2.5-Decide` or `Laya`) onto FlashProve and compare against SASH.
+- [zkProbe and AI R&D automation controls (#196)](https://github.com/ai-verification-observatory/hallmark/issues/196): combine provable prompt and response classifiers, activation probes over proved residual streams (`zkProbe`), mandatory pause prompts with periodic reminders, and double-blind TEE or ZK probe training audits. [Read the design and roadmap](docs/ZKPROBE.md).

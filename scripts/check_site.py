@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = "https://abdelstark.github.io/hallmark/"
+BASE = "https://ai-verification-observatory.github.io/hallmark/"
 
 
 class Document(HTMLParser):

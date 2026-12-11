@@ -7,7 +7,7 @@ caller statements, enrollment, source hashes, resource samples and job receipts
 are included. This is a collection of explicitly named component runs, not one
 uninterrupted fresh GPU-plus-classifier run.
 
-[Download artifacts](https://github.com/AbdelStark/hallmark/releases/tag/circle-reference-2026-10-28) · [Discussion and verification receipt](https://github.com/AbdelStark/hallmark/discussions/133) · [How to read the timings](PERFORMANCE.md)
+[Download artifacts](https://github.com/ai-verification-observatory/hallmark/releases/tag/circle-reference-2026-10-28) · [Discussion and verification receipt](https://github.com/ai-verification-observatory/hallmark/discussions/133) · [How to read the timings](PERFORMANCE.md)
 
 ## Runs and machines
 
@@ -174,10 +174,10 @@ and **12 GiB free** plus build caches.
 ```sh
 mkdir -p runs/reference-download
 cd runs/reference-download
-curl -fL -O https://github.com/AbdelStark/hallmark/releases/download/circle-reference-2026-10-28/reference-manifest.json
-curl -fL -O https://github.com/AbdelStark/hallmark/releases/download/circle-reference-2026-10-28/SHA256SUMS
-curl -fL -O https://github.com/AbdelStark/hallmark/releases/download/circle-reference-2026-10-28/llm-proofs.tar.gz
-curl -fL -O https://github.com/AbdelStark/hallmark/releases/download/circle-reference-2026-10-28/reference-records.tar.gz
+curl -fL -O https://github.com/ai-verification-observatory/hallmark/releases/download/circle-reference-2026-10-28/reference-manifest.json
+curl -fL -O https://github.com/ai-verification-observatory/hallmark/releases/download/circle-reference-2026-10-28/SHA256SUMS
+curl -fL -O https://github.com/ai-verification-observatory/hallmark/releases/download/circle-reference-2026-10-28/llm-proofs.tar.gz
+curl -fL -O https://github.com/ai-verification-observatory/hallmark/releases/download/circle-reference-2026-10-28/reference-records.tar.gz
 shasum -a 256 -c SHA256SUMS
 cd ../..
 uv run --locked --python 3.12.12 --extra train --extra llm \
@@ -248,10 +248,10 @@ hash, preprocessing root and public-wire multiplicities.
 
 | Asset | Bytes | Contents |
 |---|---:|---|
-| [LLM proof archive](https://github.com/AbdelStark/hallmark/releases/download/circle-reference-2026-10-28/llm-proofs.tar.gz) | 355,320,899 | Original accepted CUDA gzip bytes; 23 proof JSONs + 46 fixed/claim JSONs |
-| [Reference records](https://github.com/AbdelStark/hallmark/releases/download/circle-reference-2026-10-28/reference-records.tar.gz) | 93,363,516 | 988 exact files: classifier proofs/statements/enrollment, logs, resource/cost records, machine/job metadata, timing observer and original numeric evidence |
-| [Manifest](https://github.com/AbdelStark/hallmark/releases/download/circle-reference-2026-10-28/reference-manifest.json) | 522,298 | Archive/member byte counts, SHA-256, original source paths, source/backend identities and independent classifier enrollment |
-| [Checksums](https://github.com/AbdelStark/hallmark/releases/download/circle-reference-2026-10-28/SHA256SUMS) | 265 | Digests for the three assets above; manifest’s external pin remains authoritative |
+| [LLM proof archive](https://github.com/ai-verification-observatory/hallmark/releases/download/circle-reference-2026-10-28/llm-proofs.tar.gz) | 355,320,899 | Original accepted CUDA gzip bytes; 23 proof JSONs + 46 fixed/claim JSONs |
+| [Reference records](https://github.com/ai-verification-observatory/hallmark/releases/download/circle-reference-2026-10-28/reference-records.tar.gz) | 93,363,516 | 988 exact files: classifier proofs/statements/enrollment, logs, resource/cost records, machine/job metadata, timing observer and original numeric evidence |
+| [Manifest](https://github.com/ai-verification-observatory/hallmark/releases/download/circle-reference-2026-10-28/reference-manifest.json) | 522,298 | Archive/member byte counts, SHA-256, original source paths, source/backend identities and independent classifier enrollment |
+| [Checksums](https://github.com/ai-verification-observatory/hallmark/releases/download/circle-reference-2026-10-28/SHA256SUMS) | 265 | Digests for the three assets above; manifest’s external pin remains authoritative |
 
 Manifest SHA-256:
 `2ea625c25d8305d6f006f6b492cffb066e93b5d7e8d92d7da6269156c5c1e6e8`.

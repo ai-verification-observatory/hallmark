@@ -1,8 +1,8 @@
 site_name: Hallmark
 site_description: Generate and verify cryptographic proofs for a fixed TinyLlama response and rule, MLP and CNN classifier decisions.
-site_url: https://abdelstark.github.io/hallmark/
-repo_url: https://github.com/AbdelStark/hallmark
-repo_name: AbdelStark/hallmark
+site_url: https://ai-verification-observatory.github.io/hallmark/
+repo_url: https://github.com/ai-verification-observatory/hallmark
+repo_name: ai-verification-observatory/hallmark
 edit_uri: edit/main/
 docs_dir: runs/docs-source
 site_dir: site
@@ -63,6 +63,7 @@ nav:
       - Contextual CNN model card: docs/model-cards/contextual-byte-cnn.md
   - Research:
       - Evidence map: docs/research/index.md
+      - zkProbe and AI R&D controls: docs/ZKPROBE.md
       - Results and limitations: docs/RESULTS.md
       - Evaluation contract: docs/EVALUATION.md
       - MVP acceptance: docs/MVP.md
@@ -117,7 +118,7 @@ extra_javascript:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/AbdelStark/hallmark
+      link: https://github.com/ai-verification-observatory/hallmark
     - icon: material/brain
       link: https://huggingface.co/abdelstark/hallmark-contextual-byte-cnn
 validation:
