@@ -217,14 +217,14 @@ not interchangeable prover binaries.
 
 Classifier and 1.1B LLM proof sizes/timings remain different workloads.
 
-The [Circle STARK classifier epic #112](https://github.com/AbdelStark/hallmark/issues/112)
+The [Circle STARK classifier epic #112](https://github.com/ai-verification-observatory/hallmark/issues/112)
 tracks the implementation:
 
-1. [#113](https://github.com/AbdelStark/hallmark/issues/113): freeze/replay the identical relation, exports, inputs, failures and measurement protocol.
-2. [#114](https://github.com/AbdelStark/hallmark/issues/114): complete byte-rule proof, including the existing SHA-256 commitment and caller binding.
-3. [#115](https://github.com/AbdelStark/hallmark/issues/115): exact trained integer MLP proof.
-4. [#116](https://github.com/AbdelStark/hallmark/issues/116): complete contextual byte CNN proof.
-5. [#117](https://github.com/AbdelStark/hallmark/issues/117): common workflow, composed request and repeated benchmarks.
+1. [#113](https://github.com/ai-verification-observatory/hallmark/issues/113): freeze/replay the identical relation, exports, inputs, failures and measurement protocol.
+2. [#114](https://github.com/ai-verification-observatory/hallmark/issues/114): complete byte-rule proof, including the existing SHA-256 commitment and caller binding.
+3. [#115](https://github.com/ai-verification-observatory/hallmark/issues/115): exact trained integer MLP proof.
+4. [#116](https://github.com/ai-verification-observatory/hallmark/issues/116): complete contextual byte CNN proof.
+5. [#117](https://github.com/ai-verification-observatory/hallmark/issues/117): common workflow, composed request and repeated benchmarks.
 
 The classifier implementation uses direct STWO 2.2.0 as a dependency, separately
 from SASH's pinned Llama application/fork. It adapts the upstream gate-AIR/LogUp
@@ -232,3 +232,8 @@ patterns and adds Hallmark's own SHA-256/integer/classifier circuits. The
 [source map](CIRCLE-CLASSIFIERS.md#code-and-dependency-ownership) explains ownership.
 The epic is integrity-only. It does not reopen the completed [MVP](MVP.md) or
 silently satisfy the broader private/hardware v1 requirements.
+
+Two open epics coordinate proposed follow-on research beyond the completed integrity MVP:
+
+- [FlashProve track (#184)](https://github.com/ai-verification-observatory/hallmark/issues/184): evaluate moving Hallmark's LLM path and a real decision classifier (`GLiNER2.5-Decide` or `Laya`) onto FlashProve and benchmark it against SASH.
+- [zkProbe and AI R&D automation controls (#196)](https://github.com/ai-verification-observatory/hallmark/issues/196): extend the proved LLM and classifier architecture to prompt and response AI R&D classifiers, activation probes bound to proved residual streams (`zkProbe`), mandatory pause prompts with periodic reminders, and double-blind TEE or ZK probe training audits ([design and roadmap](ZKPROBE.md)).

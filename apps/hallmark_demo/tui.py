@@ -325,7 +325,10 @@ class Workbench(App):
 
     @on(Button.Pressed, "#guide")
     def guide(self):
-        webbrowser.open("https://github.com/AbdelStark/hallmark/blob/main/" + self.workflow["docs"])
+        webbrowser.open(
+            "https://github.com/ai-verification-observatory/hallmark/blob/main/"
+            + self.workflow["docs"]
+        )
 
     def action_quit(self):  # Also reached by the built-in ctrl+q binding.
         if self.owns_server and any(r["status"] in ACTIVE for r in self.runs):

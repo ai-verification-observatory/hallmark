@@ -36,7 +36,7 @@ With an existing Rust installation:
 
 ```sh
 rustup toolchain install nightly-2025-07-14 --profile minimal
-git clone https://github.com/AbdelStark/hallmark.git
+git clone https://github.com/ai-verification-observatory/hallmark.git
 cd hallmark
 make e2e
 ```

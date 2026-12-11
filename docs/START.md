@@ -22,7 +22,7 @@ results; opening an interface does not start a proof or paid job.
 ## Get the checkout
 
 ```sh
-git clone https://github.com/AbdelStark/hallmark.git
+git clone https://github.com/ai-verification-observatory/hallmark.git
 cd hallmark
 ```
 

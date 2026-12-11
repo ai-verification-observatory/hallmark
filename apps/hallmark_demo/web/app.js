@@ -154,7 +154,7 @@ async function choose(workflow) {
   $("parameters").oninput = updateCost;
   updateCost();
   $("workflow-docs").href =
-    `https://abdelstark.github.io/hallmark/${workflow.docs.replace(/\.md(?=#|$)/, "/").replace(/\.md$/, "/")}`;
+    `https://ai-verification-observatory.github.io/hallmark/${workflow.docs.replace(/\.md(?=#|$)/, "/").replace(/\.md$/, "/")}`;
   $("checks").textContent = "Checking prerequisites…";
   $("start").disabled = true;
   try {

@@ -3247,3 +3247,22 @@ small stored proof 0.62 s, fresh H200 proof 0.63 s, full-size proof 7.88 s
 `check_proof.py` timings (1.45 s, 7.99 s) and this re-timing. The FlashProve
 decision is renumbered 0092 → 0093 because #181 merged its Slurm decision as
 0092 first. No spend.
+
+## 2026-12-11: zkProbe and AI R&D automation roadmap, epic #196 and org link update
+
+Scope: add [docs/ZKPROBE.md](../docs/ZKPROBE.md) covering the proposed four-layer
+track (provable prompt and response AI R&D classifiers, `zkProbe` residual-stream
+activation probes, provable mandatory prompts and periodic reminders, and
+double-blind TEE or cryptographic ZK probe training audits), file
+[epic #196](https://github.com/ai-verification-observatory/hallmark/issues/196)
+and nine linked sub-issues (`#197` to `#205`) on `ai-verification-observatory/hallmark`,
+record the six external literature references in [SOURCES.md](SOURCES.md), and
+update active repository, Pages and workbench URLs to `ai-verification-observatory/hallmark`
+while leaving immutable historical evidence and pinned spec-check records unchanged.
+
+Validation: `make check` (lock, Ruff lint/format, mypy, 2,307 tests, `check-spec`,
+`check-conformance` with 156 software matches, `check-admission`), `make check-demo`
+(61 tests) and `make docs` (strict Zensical build, 175 pages, 14,884 local links
+and assets checked). No runtime code, circuit, model, threshold, enrollment pin,
+verifier identity or historical measurement changed; no proving job, hardware
+attestation or paid compute ran.
